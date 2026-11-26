@@ -21,6 +21,9 @@ I received my Ph.D. from Peking University in 2025, advised by [Prof. Liwei Wang
 
 ### Preprints
 
+* [Maco-RL: Scaling Agent Capabilities with Mixed-Task Reinforcement Learning](https://arxiv.org/abs/2611.34703). \\
+Jiacheng Zhang\*, Qixing Zhou\*, **Haiyang Wang**<sup>†</sup>, Qipeng Gu, Shuzhe Wu, Feiyang Pan, Lue Fan<sup>†</sup>, Dandan Tu<sup>†</sup>, Zhaoxiang Zhang<sup>†</sup>.
+
 * [Claw-Anything: Benchmarking Always-On Personal Assistants with Broader Access to User's Digital World](https://arxiv.org/abs/2605.26086). \\
 Yusong Lin, Xinyuan Liang, **Haiyang Wang**<sup>†</sup>, Qipeng Gu, Siqi Cheng, Jiangui Chen, Shuzhe Wu, Feiyang Pan, Lue Fan, Sanyuan Zhao<sup>†</sup>, Dandan Tu<sup>†</sup>. \[[Code](https://github.com/LiberCoders/CLaw-Anything)\] &nbsp;<a href="https://github.com/LiberCoders/CLaw-Anything"><img alt="GitHub stars" style="vertical-align:middle" src="https://img.shields.io/github/stars/LiberCoders/CLaw-Anything?style=social"></a> &nbsp;\[[Dataset](https://huggingface.co/datasets/LiberCoders/Claw-Anything)\] &nbsp;<a href="https://huggingface.co/datasets/LiberCoders/Claw-Anything"><img alt="Hugging Face downloads" style="vertical-align:middle" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fhuggingface.co%2Fapi%2Fdatasets%2FLiberCoders%2FCLaw-Anything&query=%24.downloads&label=Downloads&suffix=%20monthly&color=white&logo=huggingface&logoColor=FFD21E"></a>
 
