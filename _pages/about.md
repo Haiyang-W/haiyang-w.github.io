@@ -51,16 +51,22 @@ I received my Ph.D. from Peking University in 2025, advised by [Prof. Liwei Wang
   <span class="meta"><span class="venue pre">arXiv 2026</span><a class="plink" href="https://arxiv.org/abs/2611.34703">Paper</a></span>
 </li>
 
-<li>
-  <a class="title" href="https://arxiv.org/abs/2605.26086">Claw-Anything: Benchmarking Always-On Personal Assistants with Broader Access to User's Digital World</a>
-  <span class="authors">Yusong Lin, Xinyuan Liang, <b>Haiyang Wang</b>†, Qipeng Gu, Siqi Cheng, Jiangui Chen, Shuzhe Wu, Feiyang Pan, Lue Fan, Sanyuan Zhao†, Dandan Tu†</span>
-  <span class="meta"><span class="venue pre">arXiv 2026</span><a class="plink" href="https://arxiv.org/abs/2605.26086">Paper</a><a class="plink" href="https://github.com/LiberCoders/CLaw-Anything">Code</a><a class="plink" href="https://huggingface.co/datasets/LiberCoders/Claw-Anything">Dataset</a><a href="https://github.com/LiberCoders/CLaw-Anything"><img alt="GitHub stars" src="https://img.shields.io/github/stars/LiberCoders/CLaw-Anything?style=social"></a></span>
+<li class="has-teaser">
+  <a class="teaser" href="https://arxiv.org/abs/2605.26086"><img src="/images/papers/claw.png" alt="Claw-Anything overview" loading="lazy"></a>
+  <div class="pub-body">
+    <a class="title" href="https://arxiv.org/abs/2605.26086">Claw-Anything: Benchmarking Always-On Personal Assistants with Broader Access to User's Digital World</a>
+    <span class="authors">Yusong Lin, Xinyuan Liang, <b>Haiyang Wang</b>†, Qipeng Gu, Siqi Cheng, Jiangui Chen, Shuzhe Wu, Feiyang Pan, Lue Fan, Sanyuan Zhao†, Dandan Tu†</span>
+    <span class="meta"><span class="venue pre">arXiv 2026</span><a class="plink" href="https://arxiv.org/abs/2605.26086">Paper</a><a class="plink" href="https://github.com/LiberCoders/CLaw-Anything">Code</a><a class="plink" href="https://huggingface.co/datasets/LiberCoders/Claw-Anything">Dataset</a><a href="https://github.com/LiberCoders/CLaw-Anything"><img alt="GitHub stars" src="https://img.shields.io/github/stars/LiberCoders/CLaw-Anything?style=social"></a></span>
+  </div>
 </li>
 
-<li>
-  <a class="title" href="https://arxiv.org/pdf/2602.10999">CLI-Gym: Scalable CLI Task Generation via Agentic Environment Inversion</a>
-  <span class="authors">Yusong Lin, <b>Haiyang Wang</b>†, Shuzhe Wu, Lue Fan, Feiyang Pan, Sanyuan Zhao†, Dandan Tu†</span>
-  <span class="meta"><span class="venue pre">arXiv 2026</span><a class="plink" href="https://arxiv.org/pdf/2602.10999">Paper</a><a class="plink" href="https://github.com/LiberCoders/CLI-Gym">Code</a><a class="plink" href="https://huggingface.co/datasets/LiberCoders/CLI-Gym">Dataset</a><a href="https://github.com/LiberCoders/CLI-Gym"><img alt="GitHub stars" src="https://img.shields.io/github/stars/LiberCoders/CLI-Gym?style=social"></a></span>
+<li class="has-teaser">
+  <a class="teaser" href="https://arxiv.org/pdf/2602.10999"><img src="/images/papers/cligym.png" alt="CLI-Gym overview" loading="lazy"></a>
+  <div class="pub-body">
+    <a class="title" href="https://arxiv.org/pdf/2602.10999">CLI-Gym: Scalable CLI Task Generation via Agentic Environment Inversion</a>
+    <span class="authors">Yusong Lin, <b>Haiyang Wang</b>†, Shuzhe Wu, Lue Fan, Feiyang Pan, Sanyuan Zhao†, Dandan Tu†</span>
+    <span class="meta"><span class="venue pre">arXiv 2026</span><a class="plink" href="https://arxiv.org/pdf/2602.10999">Paper</a><a class="plink" href="https://github.com/LiberCoders/CLI-Gym">Code</a><a class="plink" href="https://huggingface.co/datasets/LiberCoders/CLI-Gym">Dataset</a><a href="https://github.com/LiberCoders/CLI-Gym"><img alt="GitHub stars" src="https://img.shields.io/github/stars/LiberCoders/CLI-Gym?style=social"></a></span>
+  </div>
 </li>
 
 </ul>
@@ -69,28 +75,40 @@ I received my Ph.D. from Peking University in 2025, advised by [Prof. Liwei Wang
 
 <ul class="pubs">
 
-<li>
-  <a class="title" href="https://arxiv.org/abs/2605.26114">MobileGym: A Verifiable and Highly Parallel Simulation Platform for Mobile GUI Agent Research</a>
-  <span class="authors">Dingbang Wu*, Rui Hao*, <b>Haiyang Wang</b>, Shuzhe Wu, Han Xiao, Zhenghong Li, Bojiang Zhou, Zheng Ju, Zichen Liu, Lue Fan†, Zhaoxiang Zhang†</span>
-  <span class="meta"><span class="venue">EMNLP 2026</span><a class="plink" href="https://arxiv.org/abs/2605.26114">Paper</a><a class="plink" href="https://github.com/Purewhiter/mobilegym">Code</a><a href="https://github.com/Purewhiter/mobilegym"><img alt="GitHub stars" src="https://img.shields.io/github/stars/Purewhiter/mobilegym?style=social"></a></span>
+<li class="has-teaser">
+  <a class="teaser" href="https://arxiv.org/abs/2605.26114"><img src="/images/papers/mobilegym.jpg" alt="MobileGym overview" loading="lazy"></a>
+  <div class="pub-body">
+    <a class="title" href="https://arxiv.org/abs/2605.26114">MobileGym: A Verifiable and Highly Parallel Simulation Platform for Mobile GUI Agent Research</a>
+    <span class="authors">Dingbang Wu*, Rui Hao*, <b>Haiyang Wang</b>, Shuzhe Wu, Han Xiao, Zhenghong Li, Bojiang Zhou, Zheng Ju, Zichen Liu, Lue Fan†, Zhaoxiang Zhang†</span>
+    <span class="meta"><span class="venue">EMNLP 2026</span><a class="plink" href="https://arxiv.org/abs/2605.26114">Paper</a><a class="plink" href="https://github.com/Purewhiter/mobilegym">Code</a><a href="https://github.com/Purewhiter/mobilegym"><img alt="GitHub stars" src="https://img.shields.io/github/stars/Purewhiter/mobilegym?style=social"></a></span>
+  </div>
 </li>
 
-<li>
-  <a class="title" href="https://arxiv.org/pdf/2602.10975">FeatureBench: Benchmarking Agentic Coding for Complex Feature Development</a>
-  <span class="authors">Qixing Zhou*, Jiacheng Zhang*, <b>Haiyang Wang*</b>, Rui Hao, Jiahe Wang, Minghao Han, Yuxue Yang, Shuzhe Wu, Feiyang Pan, Lue Fan†, Dandan Tu, Zhaoxiang Zhang†</span>
-  <span class="meta"><span class="venue">ICLR 2026</span><a class="plink" href="https://arxiv.org/pdf/2602.10975">Paper</a><a class="plink" href="https://github.com/LiberCoders/FeatureBench">Code</a><a class="plink" href="https://huggingface.co/datasets/LiberCoders/FeatureBench">Dataset</a><a href="https://github.com/LiberCoders/FeatureBench"><img alt="GitHub stars" src="https://img.shields.io/github/stars/LiberCoders/FeatureBench?style=social"></a><a href="https://huggingface.co/datasets/LiberCoders/FeatureBench"><img alt="Hugging Face downloads" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fhuggingface.co%2Fapi%2Fdatasets%2FLiberCoders%2FFeatureBench&query=%24.downloads&label=Downloads&suffix=%20monthly&color=white&logo=huggingface&logoColor=FFD21E"></a></span>
+<li class="has-teaser">
+  <a class="teaser" href="https://arxiv.org/pdf/2602.10975"><img src="/images/papers/featurebench.png" alt="FeatureBench overview" loading="lazy"></a>
+  <div class="pub-body">
+    <a class="title" href="https://arxiv.org/pdf/2602.10975">FeatureBench: Benchmarking Agentic Coding for Complex Feature Development</a>
+    <span class="authors">Qixing Zhou*, Jiacheng Zhang*, <b>Haiyang Wang*</b>, Rui Hao, Jiahe Wang, Minghao Han, Yuxue Yang, Shuzhe Wu, Feiyang Pan, Lue Fan†, Dandan Tu, Zhaoxiang Zhang†</span>
+    <span class="meta"><span class="venue">ICLR 2026</span><a class="plink" href="https://arxiv.org/pdf/2602.10975">Paper</a><a class="plink" href="https://github.com/LiberCoders/FeatureBench">Code</a><a class="plink" href="https://huggingface.co/datasets/LiberCoders/FeatureBench">Dataset</a><a href="https://github.com/LiberCoders/FeatureBench"><img alt="GitHub stars" src="https://img.shields.io/github/stars/LiberCoders/FeatureBench?style=social"></a><a href="https://huggingface.co/datasets/LiberCoders/FeatureBench"><img alt="Hugging Face downloads" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fhuggingface.co%2Fapi%2Fdatasets%2FLiberCoders%2FFeatureBench&query=%24.downloads&label=Downloads&suffix=%20monthly&color=white&logo=huggingface&logoColor=FFD21E"></a></span>
+  </div>
 </li>
 
-<li>
-  <a class="title" href="https://arxiv.org/abs/2410.23168">TokenFormer: Rethinking Transformer Scaling with Tokenized Model Parameters</a>
-  <span class="authors"><b>Haiyang Wang*</b>, Yue Fan*, Muhammad Ferjad Naeem, Yongqin Xian, Jan Eric Lenssen, Liwei Wang, Federico Tombari, Bernt Schiele</span>
-  <span class="meta"><span class="venue">ICLR 2025</span><span class="award">Spotlight · 3.20% acceptance</span><a class="plink" href="https://arxiv.org/abs/2410.23168">Paper</a><a class="plink" href="https://github.com/Haiyang-W/TokenFormer">Code</a><a href="https://github.com/Haiyang-W/TokenFormer"><img alt="GitHub stars" src="https://img.shields.io/github/stars/Haiyang-W/TokenFormer?style=social"></a></span>
+<li class="has-teaser">
+  <a class="teaser" href="https://arxiv.org/abs/2410.23168"><img src="/images/papers/tokenformer.png" alt="TokenFormer overview" loading="lazy"></a>
+  <div class="pub-body">
+    <a class="title" href="https://arxiv.org/abs/2410.23168">TokenFormer: Rethinking Transformer Scaling with Tokenized Model Parameters</a>
+    <span class="authors"><b>Haiyang Wang*</b>, Yue Fan*, Muhammad Ferjad Naeem, Yongqin Xian, Jan Eric Lenssen, Liwei Wang, Federico Tombari, Bernt Schiele</span>
+    <span class="meta"><span class="venue">ICLR 2025</span><span class="award">Spotlight · 3.20% acceptance</span><a class="plink" href="https://arxiv.org/abs/2410.23168">Paper</a><a class="plink" href="https://github.com/Haiyang-W/TokenFormer">Code</a><a href="https://github.com/Haiyang-W/TokenFormer"><img alt="GitHub stars" src="https://img.shields.io/github/stars/Haiyang-W/TokenFormer?style=social"></a></span>
+  </div>
 </li>
 
-<li>
-  <a class="title" href="https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/04158.pdf">GiT: Towards Generalist Vision Transformer through Universal Language Interface</a>
-  <span class="authors"><b>Haiyang Wang*</b>, Hao Tang*, Li Jiang†, Shaoshuai Shi, Muhammad Ferjad Naeem, Hongsheng Li, Bernt Schiele, Liwei Wang†</span>
-  <span class="meta"><span class="venue">ECCV 2024</span><span class="award">Oral · 2.32% acceptance</span><a class="plink" href="https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/04158.pdf">Paper</a><a class="plink" href="https://github.com/Haiyang-W/GiT">Code</a><a href="https://github.com/Haiyang-W/GiT"><img alt="GitHub stars" src="https://img.shields.io/github/stars/Haiyang-W/GiT?style=social"></a></span>
+<li class="has-teaser">
+  <a class="teaser" href="https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/04158.pdf"><img src="/images/papers/git.png" alt="GiT overview" loading="lazy"></a>
+  <div class="pub-body">
+    <a class="title" href="https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/04158.pdf">GiT: Towards Generalist Vision Transformer through Universal Language Interface</a>
+    <span class="authors"><b>Haiyang Wang*</b>, Hao Tang*, Li Jiang†, Shaoshuai Shi, Muhammad Ferjad Naeem, Hongsheng Li, Bernt Schiele, Liwei Wang†</span>
+    <span class="meta"><span class="venue">ECCV 2024</span><span class="award">Oral · 2.32% acceptance</span><a class="plink" href="https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/04158.pdf">Paper</a><a class="plink" href="https://github.com/Haiyang-W/GiT">Code</a><a href="https://github.com/Haiyang-W/GiT"><img alt="GitHub stars" src="https://img.shields.io/github/stars/Haiyang-W/GiT?style=social"></a></span>
+  </div>
 </li>
 
 <li>
@@ -99,16 +117,22 @@ I received my Ph.D. from Peking University in 2025, advised by [Prof. Liwei Wang
   <span class="meta"><span class="venue">NeurIPS 2023</span><a class="plink" href="https://proceedings.neurips.cc/paper_files/paper/2023/file/903f778fe1341e5351b5b63e0e6b197f-Paper-Conference.pdf">Paper</a></span>
 </li>
 
-<li>
-  <a class="title" href="https://openaccess.thecvf.com/content/ICCV2023/papers/Wang_UniTR_A_Unified_and_Efficient_Multi-Modal_Transformer_for_Birds-Eye-View_Representation_ICCV_2023_paper.pdf">UniTR: A Unified and Efficient Multi-Modal Transformer for Bird's-Eye-View Representation</a>
-  <span class="authors"><b>Haiyang Wang*</b>, Hao Tang*, Shaoshuai Shi†, Aoxue Li, Zhenguo Li, Bernt Schiele, Liwei Wang†</span>
-  <span class="meta"><span class="venue">ICCV 2023</span><a class="plink" href="https://openaccess.thecvf.com/content/ICCV2023/papers/Wang_UniTR_A_Unified_and_Efficient_Multi-Modal_Transformer_for_Birds-Eye-View_Representation_ICCV_2023_paper.pdf">Paper</a><a class="plink" href="https://github.com/Haiyang-W/UniTR">Code</a><a href="https://github.com/Haiyang-W/UniTR"><img alt="GitHub stars" src="https://img.shields.io/github/stars/Haiyang-W/UniTR?style=social"></a></span>
+<li class="has-teaser">
+  <a class="teaser" href="https://openaccess.thecvf.com/content/ICCV2023/papers/Wang_UniTR_A_Unified_and_Efficient_Multi-Modal_Transformer_for_Birds-Eye-View_Representation_ICCV_2023_paper.pdf"><img src="/images/papers/unitr.png" alt="UniTR overview" loading="lazy"></a>
+  <div class="pub-body">
+    <a class="title" href="https://openaccess.thecvf.com/content/ICCV2023/papers/Wang_UniTR_A_Unified_and_Efficient_Multi-Modal_Transformer_for_Birds-Eye-View_Representation_ICCV_2023_paper.pdf">UniTR: A Unified and Efficient Multi-Modal Transformer for Bird's-Eye-View Representation</a>
+    <span class="authors"><b>Haiyang Wang*</b>, Hao Tang*, Shaoshuai Shi†, Aoxue Li, Zhenguo Li, Bernt Schiele, Liwei Wang†</span>
+    <span class="meta"><span class="venue">ICCV 2023</span><a class="plink" href="https://openaccess.thecvf.com/content/ICCV2023/papers/Wang_UniTR_A_Unified_and_Efficient_Multi-Modal_Transformer_for_Birds-Eye-View_Representation_ICCV_2023_paper.pdf">Paper</a><a class="plink" href="https://github.com/Haiyang-W/UniTR">Code</a><a href="https://github.com/Haiyang-W/UniTR"><img alt="GitHub stars" src="https://img.shields.io/github/stars/Haiyang-W/UniTR?style=social"></a></span>
+  </div>
 </li>
 
-<li>
-  <a class="title" href="https://openaccess.thecvf.com/content/CVPR2023/papers/Wang_DSVT_Dynamic_Sparse_Voxel_Transformer_With_Rotated_Sets_CVPR_2023_paper.pdf">DSVT: Dynamic Sparse Voxel Transformer with Rotated Sets</a>
-  <span class="authors"><b>Haiyang Wang*</b>, Chen Shi*, Shaoshuai Shi†, Meng Li, Sen Wang, Di He, Bernt Schiele, Liwei Wang†</span>
-  <span class="meta"><span class="venue">CVPR 2023</span><a class="plink" href="https://openaccess.thecvf.com/content/CVPR2023/papers/Wang_DSVT_Dynamic_Sparse_Voxel_Transformer_With_Rotated_Sets_CVPR_2023_paper.pdf">Paper</a><a class="plink" href="https://github.com/Haiyang-W/DSVT">Code</a><a href="https://github.com/Haiyang-W/DSVT"><img alt="GitHub stars" src="https://img.shields.io/github/stars/Haiyang-W/DSVT?style=social"></a></span>
+<li class="has-teaser">
+  <a class="teaser" href="https://openaccess.thecvf.com/content/CVPR2023/papers/Wang_DSVT_Dynamic_Sparse_Voxel_Transformer_With_Rotated_Sets_CVPR_2023_paper.pdf"><img src="/images/papers/dsvt.png" alt="DSVT overview" loading="lazy"></a>
+  <div class="pub-body">
+    <a class="title" href="https://openaccess.thecvf.com/content/CVPR2023/papers/Wang_DSVT_Dynamic_Sparse_Voxel_Transformer_With_Rotated_Sets_CVPR_2023_paper.pdf">DSVT: Dynamic Sparse Voxel Transformer with Rotated Sets</a>
+    <span class="authors"><b>Haiyang Wang*</b>, Chen Shi*, Shaoshuai Shi†, Meng Li, Sen Wang, Di He, Bernt Schiele, Liwei Wang†</span>
+    <span class="meta"><span class="venue">CVPR 2023</span><a class="plink" href="https://openaccess.thecvf.com/content/CVPR2023/papers/Wang_DSVT_Dynamic_Sparse_Voxel_Transformer_With_Rotated_Sets_CVPR_2023_paper.pdf">Paper</a><a class="plink" href="https://github.com/Haiyang-W/DSVT">Code</a><a href="https://github.com/Haiyang-W/DSVT"><img alt="GitHub stars" src="https://img.shields.io/github/stars/Haiyang-W/DSVT?style=social"></a></span>
+  </div>
 </li>
 
 <li>
