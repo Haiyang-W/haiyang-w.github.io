@@ -173,7 +173,7 @@ body,
   }
 
   li {
-    font-size: 13px;
+    font-size: 14px;
     line-height: 1.6;
     color: $km-text;
     margin-bottom: 3px;
@@ -432,4 +432,13 @@ html {
       font-size: 15px;
     }
   }
+}
+
+/* equal-contribution / corresponding-author marks, superscript like a paper */
+.page__content .pub-authors sup,
+.page__content .pub-note sup {
+  font-size: 0.72em;
+  line-height: 0;
+  vertical-align: super;
+  margin-left: 1px;
 }
