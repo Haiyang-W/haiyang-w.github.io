@@ -76,7 +76,7 @@ I received my Ph.D. from Peking University in 2025, advised by [Prof. Liwei Wang
 <ul class="pubs">
 
 <li class="has-teaser">
-  <a class="teaser" href="https://arxiv.org/abs/2605.26114"><img src="/images/papers/mobilegym.jpg" alt="MobileGym overview" loading="lazy"></a>
+  <a class="teaser" href="https://arxiv.org/abs/2605.26114"><img src="/images/papers/mobilegym.png" alt="MobileGym overview" loading="lazy"></a>
   <div class="pub-body">
     <a class="title" href="https://arxiv.org/abs/2605.26114">MobileGym: A Verifiable and Highly Parallel Simulation Platform for Mobile GUI Agent Research</a>
     <span class="authors">Dingbang Wu*, Rui Hao*, <b>Haiyang Wang</b>, Shuzhe Wu, Han Xiao, Zhenghong Li, Bojiang Zhou, Zheng Ju, Zichen Liu, Lue Fan†, Zhaoxiang Zhang†</span>
