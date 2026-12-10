@@ -8,7 +8,7 @@
 
 # Basic Site Settings
 locale                   : "en-US"
-title                    : "Haiyang Wang's Homepage (汪海洋)"
+title                    : "Haiyang Wang"
 title_separator          : "-"
 name                     : &name "Haiyang Wang"
 description              : &description "A researcher at Huawei Technologies Ltd"
