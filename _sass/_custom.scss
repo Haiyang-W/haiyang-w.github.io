@@ -150,23 +150,54 @@ body,
 }
 
 .pub-note {
-  font-size: 0.9em;
+  font-size: 0.82em;
   color: $muted;
   margin-bottom: 0;
 }
 
 .pub {
-  margin: 0 0 1.3em;
-  line-height: 1.55;
+  margin: 0 0 1.15em;
+  font-size: 0.86em;
+  line-height: 1.5;
 
-  i {
-    font-size: 1.03em;
+  .pub-title {
+    font-size: 1.08em;
+    font-weight: 700;
+    color: #111;
+    line-height: 1.4;
+    margin-bottom: 0.15em;
+  }
+
+  .pub-authors {
+    color: #3a3a3a;
+
+    b {
+      color: #000;
+    }
+  }
+
+  .pub-venue {
+    font-style: italic;
+    color: #555;
+
+    b {
+      font-style: normal;
+      color: #222;
+    }
+  }
+
+  .pub-links {
+    margin-top: 0.25em;
+
+    a {
+      font-weight: 600;
+    }
   }
 }
 
 .pub img.badge {
   display: inline-block;
   vertical-align: middle;
-  margin: 0 0 0 0.15em;
-  height: 20px;
+  margin: -2px 0 0 0.1em;
+  height: 18px;
 }
