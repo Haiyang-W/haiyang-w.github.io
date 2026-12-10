@@ -326,51 +326,60 @@ body,
   }
 }
 
-/* top-bar links (e.g. Blog), styled after lilianweng.github.io */
-.greedy-nav .masthead__menu-item:not(.masthead__menu-item--lg) a {
-  font-size: 16px;
-  font-weight: 500;
-  color: rgb(30, 30, 30);
-  padding: 2px 0;
-  border-bottom: 2px solid transparent;
-  transition: border-color 0.15s ease;
-
-  &:before {
-    display: none; /* drop the theme's hover underline animation */
-  }
-
-  &:hover {
-    color: #000;
-    border-bottom-color: rgb(30, 30, 30);
-  }
+/* right-side top-bar links (Blog, Publications), styled after lilianweng.github.io */
+html {
+  scroll-behavior: smooth;
 }
 
-/* pin the last top-bar link (Blog) to the right edge */
-@media (min-width: 601px) {
-  .greedy-nav {
-    position: relative;
+.greedy-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
 
-    .visible-links li.masthead__menu-item:last-child:not(.masthead__menu-item--lg) {
-      position: absolute;
-      right: 0;
-      top: 50%;
-      transform: translateY(-50%);
+.greedy-nav .nav-right {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin: 0 0 0 auto;
+  padding: 0;
+  list-style: none;
+  clear: none;
 
-      a {
-        margin-right: 0;
-      }
+  li {
+    margin: 0;
+  }
+
+  a {
+    display: inline-block;
+    margin: 0;
+    font-size: 16px;
+    font-weight: 500;
+    color: rgb(30, 30, 30);
+    text-decoration: none;
+    padding: 2px 0;
+    border-bottom: 2px solid transparent;
+    transition: border-color 0.15s ease;
+
+    &:hover {
+      color: #000;
+      border-bottom-color: rgb(30, 30, 30);
     }
   }
 }
 
-/* keep Blog visible next to the title on phones */
+/* keep the title and right links on one row on phones */
 @media (max-width: 600px) {
   .greedy-nav .masthead__menu-item--lg a {
     font-size: 15px;
   }
 
-  .greedy-nav .masthead__menu-item:not(.masthead__menu-item--lg) a {
-    font-size: 15px;
-    margin-left: 0.8em;
+  .greedy-nav .nav-right {
+    gap: 14px;
+
+    a {
+      font-size: 14px;
+    }
   }
 }

@@ -7,3 +7,5 @@
 main:
   - title: "Blog"
     url: https://haiyang-w.github.io/ai-frontier-notes/
+  - title: "Publications"
+    url: /#selected-publications
