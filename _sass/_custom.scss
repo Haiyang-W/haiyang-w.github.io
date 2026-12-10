@@ -1,10 +1,13 @@
 /* ==========================================================================
-   Homepage styling: minimal, classic academic layout
+   Homepage styling, modeled on Kaiming He's homepage
+   (Arial throughout, #444 text, compact 13px detail lines,
+   colored bar beside each publication)
    ========================================================================== */
 
-$link: #1a4f9c;
-$muted: #555;
-$academic-serif: Charter, "Bitstream Charter", "Sitka Text", Cambria, Georgia, "Times New Roman", "Songti SC", "STSong", serif;
+$km-font: Arial, "Helvetica Neue", Helvetica, "PingFang SC", "Microsoft YaHei", sans-serif;
+$km-text: #444;
+$km-gray: #808080;
+$km-bar: #ffcc99;
 
 /* one typeface across the whole page */
 body,
@@ -15,8 +18,9 @@ body,
 .sidebar p,
 .sidebar li,
 .author__urls-wrapper,
-.page__title {
-  font-family: $academic-serif;
+.page__title,
+.page__content {
+  font-family: $km-font;
 }
 
 /* top bar */
@@ -26,171 +30,171 @@ body,
 
 .greedy-nav .masthead__menu-item--lg a {
   font-weight: 700;
-  font-size: 1.05em;
-  color: #111;
-  letter-spacing: 0.01em;
+  color: #222;
 }
 
 /* page title */
 .page__title {
-  font-size: 1.6em;
+  font-size: 22px;
   font-weight: 700;
-  color: #000;
-  margin-bottom: 0.6em;
+  color: #222;
+  margin-bottom: 12px;
 }
 
-/* sidebar profile */
+/* ---------- sidebar profile ---------- */
+
 .author__avatar img {
-  max-width: 150px;
+  max-width: 160px;
   padding: 0;
   border: 0;
   border-radius: 50%;
-  box-shadow: 0 0 0 1px #e2e2e2;
 }
 
 .sidebar .author__name {
-  font-family: $academic-serif;
-  font-size: 1.35em;
+  font-family: $km-font;
+  font-size: 20px;
   font-weight: 700;
-  color: #000;
-  line-height: 1.2;
-  margin-bottom: 0.1em;
+  color: #222;
+  line-height: 1.3;
 }
 
 .sidebar .author__name-zh {
-  margin: 0 0 0.6em;
-  font-size: 0.95em;
-  color: $muted;
-  letter-spacing: 0.15em;
+  font-weight: 700;
 }
 
 .sidebar .author__bio {
-  margin: 0 0 1em;
-  font-size: 0.9em;
-  line-height: 1.45;
-  color: #333;
+  margin: 4px 0 14px;
+  font-size: 14px;
+  line-height: 1.5;
+  color: $km-text;
 }
 
 .sidebar .author__urls {
   li {
-    font-size: 0.88em;
-    color: #333;
-    line-height: 1.4;
-    margin-bottom: 0.15em;
+    font-size: 14px;
+    color: $km-text;
+    line-height: 1.5;
   }
 
   a {
-    color: #333;
-    margin-bottom: 0.2em;
+    color: $km-text;
 
     &:hover {
-      color: $link;
-      text-decoration: none;
+      color: #000;
+      text-decoration: underline;
     }
   }
 
   i, .ai, .fab, .fas, .fa-solid {
     width: 1.3em;
-    color: #777;
+    color: $km-gray;
     text-align: center;
   }
 }
 
-.sidebar .author__urls {
-  @include breakpoint($large) {
-    padding-top: 0.8em;
-    border-top: 1px solid #e5e5e5;
-  }
-}
+/* ---------- main content ---------- */
 
 .page__content {
-  font-family: $academic-serif;
-  font-size: 1.05em;
+  font-size: 14.5px;
   line-height: 1.6;
-  color: #111;
+  color: $km-text;
+
+  p, li {
+    font-size: 14.5px;
+  }
 
   a {
-    color: $link;
-    text-decoration: none;
+    color: $km-text;
+    text-decoration: underline;
+    text-decoration-color: #bbb;
+    text-underline-offset: 2px;
 
     &:hover {
-      text-decoration: underline;
+      color: #000;
+      text-decoration-color: #000;
     }
   }
 
-  h2 {
-    font-family: inherit;
-    font-size: 1.3em;
-    font-weight: 700;
-    color: #000;
-    margin: 2em 0 0.8em;
-    padding-bottom: 0.25em;
-    border-bottom: 1px solid #ddd;
+  b, strong {
+    color: #222;
   }
 
-  /* sub-groups within Selected Publications (Preprints / Conference Papers) */
-  h3 {
-    font-family: inherit;
-    font-size: 1.08em;
+  /* section headings: plain bold, like "Selected Publications" on the reference page */
+  h2 {
+    font-family: $km-font;
+    font-size: 18px;
     font-weight: 700;
-    font-style: normal;
-    color: #000;
-    margin: 1.8em 0 0.9em;
-    padding: 0.2em 0 0.2em 0.6em;
-    border-left: 3px solid #000;
+    color: #222;
+    margin: 32px 0 12px;
+    padding: 0;
+    border: 0;
+  }
+
+  /* Preprints / Conference Papers */
+  h3 {
+    font-family: $km-font;
+    font-size: 14px;
+    font-weight: 700;
+    color: $km-text;
+    margin: 20px 0 6px;
+    padding: 0;
+    border: 0;
   }
 
   ul {
-    margin-top: 0.4em;
+    margin-top: 4px;
   }
 
   li {
-    margin-bottom: 0.3em;
+    margin-bottom: 2px;
   }
 }
 
-.pub-note {
-  font-size: 0.82em;
-  color: $muted;
-  margin-bottom: 0;
+.page__content .pub-note {
+  margin: 0 0 4px;
+  font-size: 13px;
+  color: $km-gray;
 }
 
+/* ---------- publication entries ---------- */
+
 .pub {
-  margin: 0 0 1.15em;
-  font-size: 0.86em;
+  margin: 0 0 0 19px;
+  padding: 8px 0 8px 10px;
+  border-left: 14px solid $km-bar;
   line-height: 1.5;
 
+  & + .pub {
+    margin-top: 6px;
+  }
+
   .pub-title {
-    font-size: 1.08em;
-    font-weight: 700;
-    color: #111;
-    line-height: 1.4;
-    margin-bottom: 0.15em;
+    font-size: 16px;
+    font-style: italic;
+    font-weight: 400;
+    color: #222;
+  }
+
+  .pub-authors,
+  .pub-venue,
+  .pub-links {
+    font-size: 13px;
   }
 
   .pub-authors {
-    color: #3a3a3a;
-
-    b {
-      color: #000;
-    }
+    color: #000;
   }
 
   .pub-venue {
-    font-style: italic;
-    color: #555;
-
-    b {
-      font-style: normal;
-      color: #222;
-    }
+    color: $km-text;
   }
 
   .pub-links {
-    margin-top: 0.25em;
+    color: $km-gray;
 
     a {
-      font-weight: 600;
+      color: $km-gray;
+      text-decoration-color: #ccc;
     }
   }
 }
@@ -198,6 +202,13 @@ body,
 .pub img.badge {
   display: inline-block;
   vertical-align: middle;
-  margin: -2px 0 0 0.1em;
+  margin: -2px 0 0 4px;
   height: 18px;
+}
+
+@media (max-width: 600px) {
+  .pub {
+    margin-left: 0;
+    border-left-width: 6px;
+  }
 }
