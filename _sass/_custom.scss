@@ -135,8 +135,8 @@ body,
     font-family: $km-font;
     font-size: 14px;
     font-weight: 700;
-    color: $km-text;
-    margin: 20px 0 6px;
+    color: #222;
+    margin: 22px 0 10px;
     padding: 0;
     border: 0;
   }
@@ -159,20 +159,17 @@ body,
 /* ---------- publication entries ---------- */
 
 .pub {
-  margin: 0 0 0 19px;
-  padding: 8px 0 8px 10px;
-  border-left: 14px solid $km-bar;
-  line-height: 1.5;
-
-  & + .pub {
-    margin-top: 6px;
-  }
+  margin: 0 0 14px 2px;
+  padding: 1px 0 1px 12px;
+  border-left: 3px solid $km-bar;
+  line-height: 1.55;
 
   .pub-title {
-    font-size: 16px;
+    font-size: 14.5px;
     font-style: italic;
     font-weight: 400;
-    color: #222;
+    color: #1a1a1a;
+    margin-bottom: 1px;
   }
 
   .pub-authors,
@@ -182,19 +179,33 @@ body,
   }
 
   .pub-authors {
-    color: #000;
+    color: #444;
+
+    b {
+      color: #111;
+    }
   }
 
   .pub-venue {
-    color: $km-text;
+    color: #777;
+
+    b {
+      color: #555;
+    }
   }
 
   .pub-links {
+    margin-top: 2px;
     color: $km-gray;
 
     a {
-      color: $km-gray;
-      text-decoration-color: #ccc;
+      color: #666;
+      text-decoration: none;
+
+      &:hover {
+        color: #000;
+        text-decoration: underline;
+      }
     }
   }
 }
@@ -202,16 +213,11 @@ body,
 .pub img.badge {
   display: inline-block;
   vertical-align: middle;
-  margin: -2px 0 0 4px;
-  height: 18px;
+  margin: -2px 0 0 6px;
+  height: 16px;
 }
 
-@media (max-width: 600px) {
-  .pub {
-    margin-left: 0;
-    border-left-width: 6px;
-  }
-}
+
 
 /* ---------- homepage: no sidebar, centered single column with top header ---------- */
 
