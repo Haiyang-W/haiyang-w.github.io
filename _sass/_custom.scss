@@ -1,0 +1,220 @@
+/* ==========================================================================
+   Custom academic styling (homepage)
+   ========================================================================== */
+
+$accent: #1f4e8c;
+$accent-soft: #eaf1fb;
+$muted: #5f6b76;
+$rule: #e3e7eb;
+
+html {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+
+.page__content {
+  line-height: 1.7;
+  color: #1f2328;
+
+  p, li {
+    font-size: 0.97em;
+  }
+
+  a {
+    color: $accent;
+    text-decoration: none;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+
+  h2 {
+    font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Songti SC", serif;
+    font-weight: 700;
+    font-size: 1.45em;
+    color: #111;
+    margin: 2.2em 0 0.9em;
+    padding-bottom: 0.35em;
+    border-bottom: 2px solid $rule;
+    position: relative;
+
+    &::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -2px;
+      width: 2.6em;
+      height: 2px;
+      background: $accent;
+    }
+  }
+
+  h3 {
+    font-size: 1.02em;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: $muted;
+    margin: 1.6em 0 0.6em;
+  }
+}
+
+/* research interest keywords */
+.interests {
+  margin: 0.6em 0 1.2em;
+
+  .kw {
+    display: inline-block;
+    margin: 0 0.35em 0.45em 0;
+    padding: 0.15em 0.7em;
+    font-size: 0.82em;
+    font-weight: 500;
+    color: $accent;
+    background: $accent-soft;
+    border-radius: 999px;
+  }
+}
+
+/* hiring / notes callout */
+.callout {
+  margin: 1.2em 0;
+  padding: 0.85em 1.1em;
+  background: #f7f9fc;
+  border-left: 4px solid $accent;
+  border-radius: 4px;
+  font-size: 0.95em;
+
+  p {
+    margin: 0.3em 0;
+  }
+}
+
+/* news */
+.news {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+
+  li {
+    display: flex;
+    gap: 1em;
+    margin: 0 0 0.45em;
+  }
+
+  .date {
+    flex: 0 0 4.6em;
+    font-variant-numeric: tabular-nums;
+    font-weight: 600;
+    color: $muted;
+  }
+}
+
+/* publications */
+.pub-note {
+  font-size: 0.85em;
+  color: $muted;
+}
+
+ul.pubs {
+  list-style: none;
+  margin-left: 0;
+  padding-left: 0;
+
+  > li {
+    margin: 0 0 1.15em;
+    padding-left: 0.9em;
+    border-left: 3px solid $rule;
+    transition: border-color 0.15s ease;
+
+    &:hover {
+      border-left-color: $accent;
+    }
+  }
+
+  .title {
+    font-weight: 600;
+    color: #111;
+  }
+
+  .authors {
+    display: block;
+    color: #333;
+    font-size: 0.95em;
+
+    b, strong {
+      color: #000;
+    }
+  }
+
+  .meta {
+    display: block;
+    margin-top: 0.15em;
+    font-size: 0.92em;
+
+    img {
+      vertical-align: middle;
+      margin-left: 0.25em;
+    }
+  }
+}
+
+.venue {
+  display: inline-block;
+  padding: 0.05em 0.55em;
+  margin-right: 0.4em;
+  font-size: 0.8em;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: #fff;
+  background: $accent;
+  border-radius: 3px;
+}
+
+.venue.pre {
+  background: $muted;
+}
+
+.award {
+  display: inline-block;
+  padding: 0.05em 0.55em;
+  margin-right: 0.4em;
+  font-size: 0.8em;
+  font-weight: 600;
+  color: #9a2b1e;
+  background: #fdecea;
+  border-radius: 3px;
+}
+
+.plink {
+  margin-right: 0.3em;
+  font-size: 0.92em;
+
+  &::before { content: "["; color: $muted; }
+  &::after  { content: "]"; color: $muted; }
+}
+
+/* experience / awards lists */
+.cv-list {
+  list-style: none;
+  margin-left: 0;
+  padding-left: 0;
+
+  li {
+    display: flex;
+    justify-content: space-between;
+    gap: 1em;
+    margin-bottom: 0.4em;
+  }
+
+  .when {
+    flex: 0 0 auto;
+    color: $muted;
+    font-variant-numeric: tabular-nums;
+    font-size: 0.92em;
+  }
+}
+
+@media (max-width: 600px) {
+  .cv-list li { flex-direction: column; gap: 0; }
+  .news li { flex-direction: column; gap: 0; }
+}
