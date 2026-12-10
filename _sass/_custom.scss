@@ -212,3 +212,68 @@ body,
     border-left-width: 6px;
   }
 }
+
+/* ---------- homepage: no sidebar, centered single column with top header ---------- */
+
+.home-km {
+  #main {
+    max-width: 960px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .page {
+    float: none;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+  }
+
+  .page__title {
+    display: none;
+  }
+}
+
+.km-header {
+  display: flex;
+  align-items: center;
+  gap: 48px;
+  margin: 8px 0 28px;
+
+  .km-photo {
+    flex: 0 0 auto;
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    margin-left: 40px;
+  }
+
+  .km-info {
+    p {
+      margin: 0 0 8px;
+      font-size: 14.5px;
+      color: $km-text;
+    }
+  }
+
+  .km-name {
+    margin-bottom: 14px;
+    font-size: 24px;
+    font-weight: 700;
+    color: #222;
+  }
+}
+
+@media (max-width: 600px) {
+  .km-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+
+    .km-photo {
+      margin-left: 0;
+      width: 160px;
+      height: 160px;
+    }
+  }
+}

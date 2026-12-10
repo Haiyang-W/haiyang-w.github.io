@@ -2,11 +2,23 @@
 permalink: /
 title: "About Me"
 excerpt: "The main page about me."
-author_profile: true
+author_profile: false
+classes: home-km
 redirect_from: 
   - /about/
   - /about.html
 ---
+
+<div class="km-header">
+  <img class="km-photo" src="/images/profile.png" alt="Haiyang Wang">
+  <div class="km-info">
+    <div class="km-name">Haiyang Wang <span lang="zh-cn">汪海洋</span></div>
+    <p>Researcher, Huawei TopMinds</p>
+    <p>Beijing, China</p>
+    <p>wangocean.cs [at] gmail [dot] com</p>
+    <p class="km-links"><a href="https://scholar.google.com/citations?user=R3Av3IkAAAAJ&hl=en">Google Scholar</a> &nbsp;/&nbsp; <a href="https://github.com/Haiyang-W">GitHub</a></p>
+  </div>
+</div>
 
 I am Haiyang Wang (汪海洋), a researcher at Huawei (TopMinds). My research aims to build artificial superintelligence (ASI) on a foundation of coding agents for science and technology, through long-horizon agentic RL and recursive self-improvement. My broader vision is AI for Good: advancing AI to benefit people and society.
 
