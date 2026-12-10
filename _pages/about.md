@@ -42,14 +42,14 @@ arXiv preprint, 2026<br>
 <i>Claw-Anything: Benchmarking Always-On Personal Assistants with Broader Access to User's Digital World</i><br>
 Yusong Lin, Xinyuan Liang, <b>Haiyang Wang</b>†, Qipeng Gu, Siqi Cheng, Jiangui Chen, Shuzhe Wu, Feiyang Pan, Lue Fan, Sanyuan Zhao†, Dandan Tu†<br>
 arXiv preprint, 2026<br>
-<a href="https://arxiv.org/abs/2605.26086">arXiv</a> &nbsp;<b><a href="https://github.com/LiberCoders/CLaw-Anything">code</a></b> &nbsp;<a href="https://huggingface.co/datasets/LiberCoders/Claw-Anything">dataset</a>
+<a href="https://arxiv.org/abs/2605.26086">arXiv</a> &nbsp;<b><a href="https://github.com/LiberCoders/CLaw-Anything">code</a></b> <a href="https://github.com/LiberCoders/CLaw-Anything"><img class="badge" alt="GitHub stars" src="https://img.shields.io/github/stars/LiberCoders/CLaw-Anything?style=social"></a> &nbsp;<a href="https://huggingface.co/datasets/LiberCoders/Claw-Anything">dataset</a> <a href="https://huggingface.co/datasets/LiberCoders/Claw-Anything"><img class="badge" alt="Hugging Face downloads" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fhuggingface.co%2Fapi%2Fdatasets%2FLiberCoders%2FClaw-Anything&query=%24.downloads&label=Downloads&suffix=%20monthly&color=white&logo=huggingface&logoColor=FFD21E"></a>
 </div>
 
 <div class="pub">
 <i>CLI-Gym: Scalable CLI Task Generation via Agentic Environment Inversion</i><br>
 Yusong Lin, <b>Haiyang Wang</b>†, Shuzhe Wu, Lue Fan, Feiyang Pan, Sanyuan Zhao†, Dandan Tu†<br>
 arXiv preprint, 2026<br>
-<a href="https://arxiv.org/pdf/2602.10999">arXiv</a> &nbsp;<b><a href="https://github.com/LiberCoders/CLI-Gym">code</a></b> &nbsp;<a href="https://huggingface.co/datasets/LiberCoders/CLI-Gym">dataset</a>
+<a href="https://arxiv.org/pdf/2602.10999">arXiv</a> &nbsp;<b><a href="https://github.com/LiberCoders/CLI-Gym">code</a></b> <a href="https://github.com/LiberCoders/CLI-Gym"><img class="badge" alt="GitHub stars" src="https://img.shields.io/github/stars/LiberCoders/CLI-Gym?style=social"></a> &nbsp;<a href="https://huggingface.co/datasets/LiberCoders/CLI-Gym">dataset</a> <a href="https://huggingface.co/datasets/LiberCoders/CLI-Gym"><img class="badge" alt="Hugging Face downloads" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fhuggingface.co%2Fapi%2Fdatasets%2FLiberCoders%2FCLI-Gym&query=%24.downloads&label=Downloads&suffix=%20monthly&color=white&logo=huggingface&logoColor=FFD21E"></a>
 </div>
 
 ### Conference Papers
@@ -58,28 +58,28 @@ arXiv preprint, 2026<br>
 <i>MobileGym: A Verifiable and Highly Parallel Simulation Platform for Mobile GUI Agent Research</i><br>
 Dingbang Wu*, Rui Hao*, <b>Haiyang Wang</b>, Shuzhe Wu, Han Xiao, Zhenghong Li, Bojiang Zhou, Zheng Ju, Zichen Liu, Lue Fan†, Zhaoxiang Zhang†<br>
 Empirical Methods in Natural Language Processing (<b>EMNLP</b>), 2026<br>
-<a href="https://arxiv.org/abs/2605.26114">arXiv</a> &nbsp;<b><a href="https://github.com/Purewhiter/mobilegym">code</a></b>
+<a href="https://arxiv.org/abs/2605.26114">arXiv</a> &nbsp;<b><a href="https://github.com/Purewhiter/mobilegym">code</a></b> <a href="https://github.com/Purewhiter/mobilegym"><img class="badge" alt="GitHub stars" src="https://img.shields.io/github/stars/Purewhiter/mobilegym?style=social"></a>
 </div>
 
 <div class="pub">
 <i>FeatureBench: Benchmarking Agentic Coding for Complex Feature Development</i><br>
 Qixing Zhou*, Jiacheng Zhang*, <b>Haiyang Wang*</b>, Rui Hao, Jiahe Wang, Minghao Han, Yuxue Yang, Shuzhe Wu, Feiyang Pan, Lue Fan†, Dandan Tu, Zhaoxiang Zhang†<br>
 International Conference on Learning Representations (<b>ICLR</b>), 2026<br>
-<a href="https://arxiv.org/pdf/2602.10975">arXiv</a> &nbsp;<b><a href="https://github.com/LiberCoders/FeatureBench">code</a></b> &nbsp;<a href="https://huggingface.co/datasets/LiberCoders/FeatureBench">dataset</a>
+<a href="https://arxiv.org/pdf/2602.10975">arXiv</a> &nbsp;<b><a href="https://github.com/LiberCoders/FeatureBench">code</a></b> <a href="https://github.com/LiberCoders/FeatureBench"><img class="badge" alt="GitHub stars" src="https://img.shields.io/github/stars/LiberCoders/FeatureBench?style=social"></a> &nbsp;<a href="https://huggingface.co/datasets/LiberCoders/FeatureBench">dataset</a> <a href="https://huggingface.co/datasets/LiberCoders/FeatureBench"><img class="badge" alt="Hugging Face downloads" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fhuggingface.co%2Fapi%2Fdatasets%2FLiberCoders%2FFeatureBench&query=%24.downloads&label=Downloads&suffix=%20monthly&color=white&logo=huggingface&logoColor=FFD21E"></a>
 </div>
 
 <div class="pub">
 <i>TokenFormer: Rethinking Transformer Scaling with Tokenized Model Parameters</i><br>
 <b>Haiyang Wang*</b>, Yue Fan*, Muhammad Ferjad Naeem, Yongqin Xian, Jan Eric Lenssen, Liwei Wang, Federico Tombari, Bernt Schiele<br>
 International Conference on Learning Representations (<b>ICLR</b>), 2025 (<b>Spotlight</b>)<br>
-<a href="https://arxiv.org/abs/2410.23168">arXiv</a> &nbsp;<b><a href="https://github.com/Haiyang-W/TokenFormer">code</a></b>
+<a href="https://arxiv.org/abs/2410.23168">arXiv</a> &nbsp;<b><a href="https://github.com/Haiyang-W/TokenFormer">code</a></b> <a href="https://github.com/Haiyang-W/TokenFormer"><img class="badge" alt="GitHub stars" src="https://img.shields.io/github/stars/Haiyang-W/TokenFormer?style=social"></a>
 </div>
 
 <div class="pub">
 <i>GiT: Towards Generalist Vision Transformer through Universal Language Interface</i><br>
 <b>Haiyang Wang*</b>, Hao Tang*, Li Jiang†, Shaoshuai Shi, Muhammad Ferjad Naeem, Hongsheng Li, Bernt Schiele, Liwei Wang†<br>
 European Conference on Computer Vision (<b>ECCV</b>), 2024 (<b>Oral</b>)<br>
-<a href="https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/04158.pdf">paper</a> &nbsp;<b><a href="https://github.com/Haiyang-W/GiT">code</a></b>
+<a href="https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/04158.pdf">paper</a> &nbsp;<b><a href="https://github.com/Haiyang-W/GiT">code</a></b> <a href="https://github.com/Haiyang-W/GiT"><img class="badge" alt="GitHub stars" src="https://img.shields.io/github/stars/Haiyang-W/GiT?style=social"></a>
 </div>
 
 <div class="pub">
@@ -93,35 +93,35 @@ Neural Information Processing Systems (<b>NeurIPS</b>), 2023<br>
 <i>UniTR: A Unified and Efficient Multi-Modal Transformer for Bird's-Eye-View Representation</i><br>
 <b>Haiyang Wang*</b>, Hao Tang*, Shaoshuai Shi†, Aoxue Li, Zhenguo Li, Bernt Schiele, Liwei Wang†<br>
 International Conference on Computer Vision (<b>ICCV</b>), 2023<br>
-<a href="https://openaccess.thecvf.com/content/ICCV2023/papers/Wang_UniTR_A_Unified_and_Efficient_Multi-Modal_Transformer_for_Birds-Eye-View_Representation_ICCV_2023_paper.pdf">paper</a> &nbsp;<b><a href="https://github.com/Haiyang-W/UniTR">code</a></b>
+<a href="https://openaccess.thecvf.com/content/ICCV2023/papers/Wang_UniTR_A_Unified_and_Efficient_Multi-Modal_Transformer_for_Birds-Eye-View_Representation_ICCV_2023_paper.pdf">paper</a> &nbsp;<b><a href="https://github.com/Haiyang-W/UniTR">code</a></b> <a href="https://github.com/Haiyang-W/UniTR"><img class="badge" alt="GitHub stars" src="https://img.shields.io/github/stars/Haiyang-W/UniTR?style=social"></a>
 </div>
 
 <div class="pub">
 <i>DSVT: Dynamic Sparse Voxel Transformer with Rotated Sets</i><br>
 <b>Haiyang Wang*</b>, Chen Shi*, Shaoshuai Shi†, Meng Li, Sen Wang, Di He, Bernt Schiele, Liwei Wang†<br>
 Computer Vision and Pattern Recognition (<b>CVPR</b>), 2023<br>
-<a href="https://openaccess.thecvf.com/content/CVPR2023/papers/Wang_DSVT_Dynamic_Sparse_Voxel_Transformer_With_Rotated_Sets_CVPR_2023_paper.pdf">paper</a> &nbsp;<b><a href="https://github.com/Haiyang-W/DSVT">code</a></b>
+<a href="https://openaccess.thecvf.com/content/CVPR2023/papers/Wang_DSVT_Dynamic_Sparse_Voxel_Transformer_With_Rotated_Sets_CVPR_2023_paper.pdf">paper</a> &nbsp;<b><a href="https://github.com/Haiyang-W/DSVT">code</a></b> <a href="https://github.com/Haiyang-W/DSVT"><img class="badge" alt="GitHub stars" src="https://img.shields.io/github/stars/Haiyang-W/DSVT?style=social"></a>
 </div>
 
 <div class="pub">
 <i>CAGroup3D: Class-Aware Grouping for 3D Object Detection on Point Clouds</i><br>
 <b>Haiyang Wang*</b>, Lihe Ding*, Shaocong Dong, Shaoshuai Shi†, Aoxue Li, Jianan Li, Zhenguo Li, Liwei Wang†<br>
 Neural Information Processing Systems (<b>NeurIPS</b>), 2022<br>
-<a href="https://proceedings.neurips.cc/paper_files/paper/2022/file/c1aaf7c3f306fe94f77236dc0756d771-Paper-Conference.pdf">paper</a> &nbsp;<b><a href="https://github.com/Haiyang-W/CAGroup3D">code</a></b>
+<a href="https://proceedings.neurips.cc/paper_files/paper/2022/file/c1aaf7c3f306fe94f77236dc0756d771-Paper-Conference.pdf">paper</a> &nbsp;<b><a href="https://github.com/Haiyang-W/CAGroup3D">code</a></b> <a href="https://github.com/Haiyang-W/CAGroup3D"><img class="badge" alt="GitHub stars" src="https://img.shields.io/github/stars/Haiyang-W/CAGroup3D?style=social"></a>
 </div>
 
 <div class="pub">
 <i>MsSVT: Mixed-Scale Sparse Voxel Transformer for 3D Object Detection on Point Clouds</i><br>
 Shaocong Dong*, Lihe Ding*, <b>Haiyang Wang</b>, Tingfa Xu, Xinli Xu, Jie Wang, Ziyang Bian, Ying Wang, Jianan Li<br>
 Neural Information Processing Systems (<b>NeurIPS</b>), 2022<br>
-<a href="https://proceedings.neurips.cc/paper_files/paper/2022/file/4bad7c27534efca029ca0d366c47c0e3-Paper-Conference.pdf">paper</a> &nbsp;<b><a href="https://github.com/dscdyc/MsSVT">code</a></b>
+<a href="https://proceedings.neurips.cc/paper_files/paper/2022/file/4bad7c27534efca029ca0d366c47c0e3-Paper-Conference.pdf">paper</a> &nbsp;<b><a href="https://github.com/dscdyc/MsSVT">code</a></b> <a href="https://github.com/dscdyc/MsSVT"><img class="badge" alt="GitHub stars" src="https://img.shields.io/github/stars/dscdyc/MsSVT?style=social"></a>
 </div>
 
 <div class="pub">
 <i>RBGNet: Ray-Based Grouping for 3D Object Detection</i><br>
 <b>Haiyang Wang</b>, Shaoshuai Shi†, Ze Yang, Rongyao Fang, Qi Qian, Hongsheng Li, Bernt Schiele, Liwei Wang†<br>
 Computer Vision and Pattern Recognition (<b>CVPR</b>), 2022<br>
-<a href="https://openaccess.thecvf.com/content/CVPR2022/papers/Wang_RBGNet_Ray-Based_Grouping_for_3D_Object_Detection_CVPR_2022_paper.pdf">paper</a> &nbsp;<b><a href="https://github.com/Haiyang-W/RBGNet">code</a></b>
+<a href="https://openaccess.thecvf.com/content/CVPR2022/papers/Wang_RBGNet_Ray-Based_Grouping_for_3D_Object_Detection_CVPR_2022_paper.pdf">paper</a> &nbsp;<b><a href="https://github.com/Haiyang-W/RBGNet">code</a></b> <a href="https://github.com/Haiyang-W/RBGNet"><img class="badge" alt="GitHub stars" src="https://img.shields.io/github/stars/Haiyang-W/RBGNet?style=social"></a>
 </div>
 
 <div class="pub">
@@ -135,7 +135,7 @@ Neural Information Processing Systems (<b>NeurIPS</b>), 2021<br>
 <i>Explicit Shape Encoding for Real-Time Instance Segmentation</i><br>
 Wenqiang Xu*, <b>Haiyang Wang*</b>, Fubo Qi, Cewu Lu<br>
 International Conference on Computer Vision (<b>ICCV</b>), 2019<br>
-<a href="https://openaccess.thecvf.com/content_ICCV_2019/papers/Xu_Explicit_Shape_Encoding_for_Real-Time_Instance_Segmentation_ICCV_2019_paper.pdf">paper</a> &nbsp;<b><a href="https://github.com/WenqiangX/ese_seg">code</a></b>
+<a href="https://openaccess.thecvf.com/content_ICCV_2019/papers/Xu_Explicit_Shape_Encoding_for_Real-Time_Instance_Segmentation_ICCV_2019_paper.pdf">paper</a> &nbsp;<b><a href="https://github.com/WenqiangX/ese_seg">code</a></b> <a href="https://github.com/WenqiangX/ese_seg"><img class="badge" alt="GitHub stars" src="https://img.shields.io/github/stars/WenqiangX/ese_seg?style=social"></a>
 </div>
 
 ## Awards and Honors

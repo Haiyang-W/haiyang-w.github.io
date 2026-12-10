@@ -65,3 +65,10 @@ $muted: #555;
     font-size: 1.03em;
   }
 }
+
+.pub img.badge {
+  display: inline-block;
+  vertical-align: middle;
+  margin: 0 0 0 0.15em;
+  height: 20px;
+}
