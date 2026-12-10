@@ -23,8 +23,9 @@ author:
   # Biographic information
   avatar           : "profile.png"
   name             : "Haiyang Wang"
+  name_zh          : "汪海洋"
   pronouns         : # example: "she/her"  
-  bio              : "Researcher at Huawei TopMinds · Coding Agents & Agentic RL"
+  bio              : "Researcher, Huawei TopMinds"
   location         : "Beijing, China"
   employer         : 
   uri              : # URL
