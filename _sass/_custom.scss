@@ -324,3 +324,21 @@ body,
     color: #000;
   }
 }
+
+/* pin the last top-bar link (Blog) to the right edge */
+@media (min-width: 601px) {
+  .greedy-nav {
+    position: relative;
+
+    .visible-links li.masthead__menu-item:last-child:not(.masthead__menu-item--lg) {
+      position: absolute;
+      right: 0;
+      top: 50%;
+      transform: translateY(-50%);
+
+      a {
+        margin-right: 0;
+      }
+    }
+  }
+}
