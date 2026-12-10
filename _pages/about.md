@@ -26,7 +26,7 @@ I received my Ph.D. from Peking University in 2025, advised by [Prof. Liwei Wang
 
 **Hiring:** We recruit full-time researchers and research interns year-round, offering extensive resources and research freedom. I also welcome thoughtful discussions and informal exchanges. Please reach out at [wangocean.cs [at] gmail [dot] com](mailto:wangocean.cs@gmail.com).
 
-**Notes:** I share my learning notes and reading reflections openly in [AI Frontier Notes](https://github.com/Haiyang-W/ai-frontier-notes), in the hope that they are useful to others as we learn and grow together.
+**Notes:** I share my learning notes and reading reflections openly in [AI Frontier Notes](https://haiyang-w.github.io/ai-frontier-notes/), in the hope that they are useful to others as we learn and grow together.
 
 ## News
 
