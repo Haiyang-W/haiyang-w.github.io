@@ -236,28 +236,38 @@ body,
 
 .km-header {
   display: flex;
+  flex-direction: row;
   align-items: center;
-  gap: 48px;
-  margin: 8px 0 28px;
+  margin: 8px 0 24px;
+
+  .km-photo-col {
+    flex: 0 0 323px;
+    display: flex;
+    justify-content: center;
+  }
 
   .km-photo {
-    flex: 0 0 auto;
-    width: 200px;
-    height: 200px;
+    display: block;
+    width: 256px;
+    height: 256px;
+    max-width: none;
+    margin: 0;
     object-fit: cover;
-    margin-left: 40px;
   }
 
   .km-info {
+    flex: 1 1 auto;
+    padding-left: 8px;
+
     p {
-      margin: 0 0 8px;
-      font-size: 14.5px;
+      margin: 0 0 12px;
+      font-size: 15px;
       color: $km-text;
     }
   }
 
   .km-name {
-    margin-bottom: 14px;
+    margin-bottom: 18px;
     font-size: 24px;
     font-weight: 700;
     color: #222;
@@ -268,12 +278,19 @@ body,
   .km-header {
     flex-direction: column;
     align-items: flex-start;
-    gap: 16px;
+
+    .km-photo-col {
+      flex-basis: auto;
+      margin-bottom: 16px;
+    }
 
     .km-photo {
-      margin-left: 0;
       width: 160px;
       height: 160px;
+    }
+
+    .km-info {
+      padding-left: 0;
     }
   }
 }

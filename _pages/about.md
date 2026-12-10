@@ -10,7 +10,7 @@ redirect_from:
 ---
 
 <div class="km-header">
-  <img class="km-photo" src="/images/profile.png" alt="Haiyang Wang">
+  <div class="km-photo-col"><img class="km-photo" src="/images/profile.png" alt="Haiyang Wang"></div>
   <div class="km-info">
     <div class="km-name">Haiyang Wang <span lang="zh-cn">汪海洋</span></div>
     <p>Researcher, Huawei TopMinds</p>
