@@ -350,7 +350,7 @@ html {
 .greedy-nav .nav-right {
   display: flex;
   align-items: center;
-  gap: 32px;
+  gap: 28px;
   margin: 0 0 0 auto;
   padding: 0;
   list-style: none;
@@ -362,37 +362,53 @@ html {
 
   a {
     position: relative;
-    display: inline-block;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
     margin: 0;
-    padding: 4px 0;
-    font-size: 13px;
-    font-weight: 600;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
-    color: #555;
+    padding: 2px 0;
+    font-size: 16px;
+    font-weight: 500;
+    color: rgb(30, 30, 30);
     text-decoration: none;
-    transition: color 0.2s ease;
 
     &::after {
       content: "";
       position: absolute;
       left: 0;
       right: 0;
-      bottom: -1px;
+      bottom: -2px;
       height: 2px;
-      background: #f0a868;
+      background: rgb(30, 30, 30);
       transform: scaleX(0);
       transform-origin: center;
       transition: transform 0.25s ease;
     }
 
     &:hover {
-      color: #111;
+      color: #000;
 
       &::after {
         transform: scaleX(1);
       }
+
+      .nav-icon {
+        color: #e8914a;
+      }
     }
+  }
+
+  .nav-icon {
+    width: 16px;
+    height: 16px;
+    flex: 0 0 16px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    color: #666;
+    transition: color 0.2s ease;
   }
 }
 
@@ -413,7 +429,7 @@ html {
     margin: 4px 0 0;
 
     a {
-      font-size: 12px;
+      font-size: 15px;
     }
   }
 }
