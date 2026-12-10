@@ -33,6 +33,15 @@ body,
   padding-bottom: 14px;
 }
 
+/* homepage: top bar spans the same 960px column as the content */
+.home-km .masthead__inner-wrap {
+  max-width: 960px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1em;
+  padding-right: 1em;
+}
+
 .greedy-nav .masthead__menu-item--lg a:before {
   display: none;
 }
