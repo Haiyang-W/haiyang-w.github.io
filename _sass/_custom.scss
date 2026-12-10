@@ -437,16 +437,19 @@ html {
 /* equal-contribution / corresponding-author marks, superscript like a paper */
 .page__content .pub-authors sup,
 .page__content .pub-note sup {
-  font-size: 0.72em;
+  position: relative;
+  top: -0.35em;
+  font-size: 0.75em;
   line-height: 0;
-  vertical-align: super;
+  vertical-align: baseline;
   margin-left: 1px;
 }
 
 /* the asterisk glyph already sits high, so keep it near full size */
 .page__content .pub-authors sup.eq,
 .page__content .pub-note sup.eq {
+  top: 0;
   font-size: 1em;
-  vertical-align: 0.1em;
+  vertical-align: baseline;
   margin-left: 0;
 }
