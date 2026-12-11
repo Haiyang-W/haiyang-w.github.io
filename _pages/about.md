@@ -39,7 +39,7 @@ I received my Ph.D. from Peking University in 2025, advised by [Prof. Liwei Wang
 
 ## Blog News
 
-* 2026.12: Started [Mathematics for Machine Learning Notes](https://haiyang-w.github.io/ai-frontier-notes/mml-notes/), study notes and translations of the [MML book](https://mml-book.github.io/book/mml-book.pdf).
+* 2026.12: Started [Mathematics for Machine Learning Notes](https://haiyang-w.github.io/ai-frontier-notes/mml-notes/), study notes and translations of the [MML book](https://mml-book.github.io/book/mml-book.pdf). The first installment covers the introduction and the linear algebra basics: systems of linear equations, matrices, and how to solve them.
 * 2026.10: Posted [What if automating AI R&D triggers an intelligence explosion?](https://haiyang-w.github.io/ai-frontier-notes/rsi-talk/), notes on recursive self-improvement. They cover software-driven intelligence explosion and the mechanisms and experiments behind RSIGym, Dream-RSI, and EnvHarness.
 
 ## Selected Publications
