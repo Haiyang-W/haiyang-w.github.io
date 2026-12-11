@@ -39,6 +39,7 @@ I received my Ph.D. from Peking University in 2025, advised by [Prof. Liwei Wang
 
 ## Blog News
 
+* 2026.12: Posted [LLM Basics (LLM 基础)](https://haiyang-w.github.io/ai-frontier-notes/llm-basics/), a systematic overview of LLMs from architecture and training to inference, agents, and RAG.
 * 2026.12: Started [Mathematics for Machine Learning Notes (机器学习数学基础笔记)](https://haiyang-w.github.io/ai-frontier-notes/mml-notes/), notes on the [MML book](https://mml-book.github.io/book/mml-book.pdf).
 * 2026.10: Posted [What if automating AI R&D triggers an intelligence explosion?](https://haiyang-w.github.io/ai-frontier-notes/rsi-talk/), notes on recursive self-improvement.
 
