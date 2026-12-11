@@ -37,6 +37,11 @@ I received my Ph.D. from Peking University in 2025, advised by [Prof. Liwei Wang
 * 2026.01: [FeatureBench](https://arxiv.org/pdf/2602.10975) is accepted to ICLR 2026.
 * 2025.01: [TokenFormer](https://arxiv.org/abs/2410.23168) is accepted to ICLR 2025 as a Spotlight.
 
+## Blog News
+
+* 2026.12: Started [Mathematics for Machine Learning Notes](https://haiyang-w.github.io/ai-frontier-notes/mml-notes/), study notes and translations of the [MML book](https://mml-book.github.io/book/mml-book.pdf).
+* 2026.10: Posted [What if automating AI R&D triggers an intelligence explosion?](https://haiyang-w.github.io/ai-frontier-notes/rsi-talk/), notes on recursive self-improvement. They cover software-driven intelligence explosion and the mechanisms and experiments behind RSIGym, Dream-RSI, and EnvHarness.
+
 ## Selected Publications
 
 <p class="pub-note">(<sup class="eq">*</sup> equal contribution, <sup>†</sup> corresponding author)</p>
