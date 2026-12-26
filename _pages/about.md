@@ -66,14 +66,14 @@ I received my Ph.D. from Peking University in 2025, advised by [Prof. Liwei Wang
 <div class="pub-links"><a href="https://arxiv.org/abs/2605.26086">Paper</a> &nbsp;<a href="https://github.com/LiberCoders/CLaw-Anything"><img class="badge" alt="GitHub stars" src="https://img.shields.io/github/stars/LiberCoders/CLaw-Anything?style=social"></a> &nbsp;<a href="https://huggingface.co/datasets/LiberCoders/Claw-Anything"><img class="badge" alt="Hugging Face downloads" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fhuggingface.co%2Fapi%2Fdatasets%2FLiberCoders%2FClaw-Anything&query=%24.downloads&label=Downloads&suffix=%20monthly&color=white&logo=huggingface&logoColor=FFD21E"></a></div>
 </div>
 
+### Conference Papers
+
 <div class="pub">
 <div class="pub-title">CLI-Gym: Scalable CLI Task Generation via Agentic Environment Inversion</div>
 <div class="pub-authors">Yusong Lin, <b>Haiyang Wang</b><sup>†</sup>, Shuzhe Wu, Lue Fan, Feiyang Pan, Sanyuan Zhao<sup>†</sup>, Dandan Tu<sup>†</sup></div>
-<div class="pub-venue">arXiv preprint, 2026</div>
+<div class="pub-venue">International Conference on Learning Representations (<b>ICLR</b>), 2027</div>
 <div class="pub-links"><a href="https://arxiv.org/pdf/2602.10999">Paper</a> &nbsp;<a href="https://github.com/LiberCoders/CLI-Gym"><img class="badge" alt="GitHub stars" src="https://img.shields.io/github/stars/LiberCoders/CLI-Gym?style=social"></a> &nbsp;<a href="https://huggingface.co/datasets/LiberCoders/CLI-Gym"><img class="badge" alt="Hugging Face downloads" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fhuggingface.co%2Fapi%2Fdatasets%2FLiberCoders%2FCLI-Gym&query=%24.downloads&label=Downloads&suffix=%20monthly&color=white&logo=huggingface&logoColor=FFD21E"></a></div>
 </div>
-
-### Conference Papers
 
 <div class="pub">
 <div class="pub-title">MobileGym: A Verifiable and Highly Parallel Simulation Platform for Mobile GUI Agent Research</div>
