@@ -28,6 +28,12 @@ I received my Ph.D. from Peking University in 2025, advised by [Prof. Liwei Wang
 
 **Notes:** I share my learning notes and reading reflections openly in [AI Frontier Notes](https://haiyang-w.github.io/ai-frontier-notes/), in the hope that they are useful to others as we learn and grow together.
 
+## Blog News
+
+* 2026.12: Posted [LLM Basics (LLM 基础)](https://haiyang-w.github.io/ai-frontier-notes/llm-basics/), a systematic overview of LLMs from architecture and training to inference, agents, and RAG.
+* 2026.12: Started [Mathematics for Machine Learning Notes (机器学习数学基础笔记)](https://haiyang-w.github.io/ai-frontier-notes/mml-notes/), notes on the [MML book](https://mml-book.github.io/book/mml-book.pdf).
+* 2026.10: Posted [What if automating AI R&D triggers an intelligence explosion?](https://haiyang-w.github.io/ai-frontier-notes/rsi-talk/), notes on recursive self-improvement.
+
 ## News
 
 * 2026.11: Released [Maco-RL](https://arxiv.org/abs/2611.34703), scaling agent capabilities with mixed-task reinforcement learning.
@@ -36,12 +42,6 @@ I received my Ph.D. from Peking University in 2025, advised by [Prof. Liwei Wang
 * 2026.02: Released [CLI-Gym](https://arxiv.org/pdf/2602.10999), scalable CLI task generation via agentic environment inversion.
 * 2026.01: [FeatureBench](https://arxiv.org/pdf/2602.10975) is accepted to ICLR 2026.
 * 2025.01: [TokenFormer](https://arxiv.org/abs/2410.23168) is accepted to ICLR 2025 as a Spotlight.
-
-## Blog News
-
-* 2026.12: Posted [LLM Basics (LLM 基础)](https://haiyang-w.github.io/ai-frontier-notes/llm-basics/), a systematic overview of LLMs from architecture and training to inference, agents, and RAG.
-* 2026.12: Started [Mathematics for Machine Learning Notes (机器学习数学基础笔记)](https://haiyang-w.github.io/ai-frontier-notes/mml-notes/), notes on the [MML book](https://mml-book.github.io/book/mml-book.pdf).
-* 2026.10: Posted [What if automating AI R&D triggers an intelligence explosion?](https://haiyang-w.github.io/ai-frontier-notes/rsi-talk/), notes on recursive self-improvement.
 
 ## Selected Publications
 
