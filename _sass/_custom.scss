@@ -272,6 +272,11 @@ body,
   .page__title {
     display: none;
   }
+
+  #blog-news + ul mark {
+    color: inherit;
+    background: linear-gradient(transparent 35%, rgba($km-bar, 0.75) 35%);
+  }
 }
 
 .km-header {
