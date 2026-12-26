@@ -30,7 +30,10 @@ I received my Ph.D. from Peking University in 2025, advised by [Prof. Liwei Wang
 
 ## Blog News
 
-* 2026.12: Posted [LLM Basics (LLM 基础)](https://haiyang-w.github.io/ai-frontier-notes/llm-basics/), a systematic overview of LLMs from architecture and training to inference, agents, and RAG.
+* 2026.12: Updated [Frontier Topics (前沿热点解读)](https://haiyang-w.github.io/ai-frontier-notes/llm-basics/#part-5) with notes on [recursive self-improvement (RSI)](https://haiyang-w.github.io/ai-frontier-notes/llm-basics/#sec-rsi).
+* 2026.12: Updated December’s [Frontier Topics (前沿热点解读)](https://haiyang-w.github.io/ai-frontier-notes/llm-basics/#part-5) with notes on [GPT-Ada and Voyager](https://haiyang-w.github.io/ai-frontier-notes/llm-basics/#sec-ada), [Skydive](https://haiyang-w.github.io/ai-frontier-notes/llm-basics/#sec-cu), and [Visual Coding](https://haiyang-w.github.io/ai-frontier-notes/llm-basics/#sec-vc).
+* 2026.12: Updated [Technical Report Reviews (技术报告解读)](https://haiyang-w.github.io/ai-frontier-notes/llm-basics/#part-4) to cover [DeepSeek](https://haiyang-w.github.io/ai-frontier-notes/llm-basics/#sec-ds-27), [Kimi](https://haiyang-w.github.io/ai-frontier-notes/llm-basics/#sec-ds-29), [GLM](https://haiyang-w.github.io/ai-frontier-notes/llm-basics/#sec-ds-30), [Qwen](https://haiyang-w.github.io/ai-frontier-notes/llm-basics/#sec-ds-31), and [MiniMax](https://haiyang-w.github.io/ai-frontier-notes/llm-basics/#sec-ds-32).
+* 2026.12: Updated [LLM Basics (LLM 基础)](https://haiyang-w.github.io/ai-frontier-notes/llm-basics/) with sections on [models and architectures](https://haiyang-w.github.io/ai-frontier-notes/llm-basics/#part-1), [data and training](https://haiyang-w.github.io/ai-frontier-notes/llm-basics/#part-2), and [infrastructure](https://haiyang-w.github.io/ai-frontier-notes/llm-basics/#part-3).
 * 2026.12: Started [Mathematics for Machine Learning Notes (机器学习数学基础笔记)](https://haiyang-w.github.io/ai-frontier-notes/mml-notes/), notes on the [MML book](https://mml-book.github.io/book/mml-book.pdf).
 * 2026.10: Posted [What if automating AI R&D triggers an intelligence explosion?](https://haiyang-w.github.io/ai-frontier-notes/rsi-talk/), notes on recursive self-improvement.
 
