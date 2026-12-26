@@ -273,15 +273,12 @@ body,
     display: none;
   }
 
-  #blog-news + ul {
-    mark {
-      color: #ba4600;
-      background: transparent;
-    }
+  #blog-news + ul a {
+    color: #ba4600;
 
-    a:hover mark,
-    a:focus mark {
-      color: inherit;
+    &:hover,
+    &:focus {
+      color: #000;
     }
   }
 }
